@@ -1,0 +1,144 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+body{
+        background: linear-gradient(to right, rgb(234, 234, 234) 15%, rgba(196, 196, 196, 0.81)40%, rgb(117, 117, 117) 100%);
+
+}
+
+
+
+header{
+    display: flex;
+    justify-content: space-between;
+    height: 70px;    
+    background-color: rgb(236, 236, 236);
+    align-items: center;
+    padding: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+body header {
+    z-index: 1;
+    height:100px;
+    position: fixed ;
+    top: 0;
+    width: 100%;
+
+}
+
+
+
+.cuerpo{
+    margin: 20px;
+    padding-top: 160px;
+}
+
+.articulos{
+    display: flex;
+}
+
+.articulo1{
+    width: 70%;
+    padding: 10px;
+}
+
+.articulo2{
+    padding: 10px;
+}
+
+.cuerpo h1{
+    text-align: center;
+}
+
+.logo img{
+    height: 90px;
+    margin-right: 10px;
+    border-radius: 50px;
+}
+
+nav{
+    display: flex;
+}
+
+
+nav a{
+    font-size: 18px;
+    font-weight: 600;
+    padding-right: 50px;
+    text-decoration: none;
+    color: black;
+}
+
+nav a:hover{
+    color: gray;
+    transition: 1s;
+}
+
+nav .Hijos{
+  
+    display: none;
+    position: absolute;
+    width: 100%;
+}
+
+.tab-content{
+    box-shadow: 2px 2px 2px 2px grey;
+}
+
+
+h1{
+    text-align: center;
+}
+
+.articulo1 h3{
+padding:  10px;
+}
+
+.articulo2 h3{
+    padding-left: 100px;
+}
+
+.accordion{
+    max-width: 600px;
+    padding-left: 80px;
+    ;
+}
+
+
+footer{
+    background-color: black;
+}
+
+.TEXTO h2{
+    color:white;
+    text-align: center;
+    padding: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.Pie{
+    display: flex;
+    justify-content: space-between;    
+    padding: 15px;
+}
+
+.Pie p{
+    color: white;
+    font-size: 20px;
+}
+
+.Pie i{
+    font-size: 30px;
+    padding: 5px;
+    color: white;
+    text-align: center;
+}

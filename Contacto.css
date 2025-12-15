@@ -1,0 +1,207 @@
+*{
+       padding: 0px;
+    margin: 0px;
+}
+
+body{
+        background: linear-gradient(to right, rgb(234, 234, 234) 15%, rgba(196, 196, 196, 0.81)40%, rgb(117, 117, 117) 100%);
+}
+
+
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+
+
+header{
+    display: flex;
+    justify-content: space-between;
+    height: 70px;    
+    background-color: rgb(236, 236, 236);
+    align-items: center;
+    padding: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+body header {
+    z-index: 1;
+    height:100px;
+    position: fixed ;
+    top: 0;
+    width: 100%;
+
+}
+
+
+
+.cuerpo{
+    margin: 20px;
+    padding-top: 160px;
+    display: flex;
+}
+
+.articulo1{
+    padding: 10px;
+}
+
+.articulo2{
+    padding: 10px;
+}
+
+.cuerpo h1{
+    text-align: center;
+}
+
+.logo img{
+    height: 90px;
+    margin-right: 10px;
+    border-radius: 50px;
+}
+
+nav{
+    display: flex;
+}
+
+
+nav a{
+    font-size: 18px;
+    font-weight: 600;
+    padding-right: 50px;
+    text-decoration: none;
+    color: black;
+}
+
+nav a:hover{
+    color: gray;
+    transition: 1s;
+}
+
+nav .Hijos{
+  
+    display: none;
+    position: absolute;
+    width: 100%;
+}
+
+
+.alert{
+    width: 600px;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.parrafo2{
+    font-weight: bold;
+    }
+
+.Formulario{
+    font-weight: bold;
+    padding: 10px;
+
+}
+
+.accordion{
+    width: 670px;
+    border: solid 1px black;
+}
+
+
+.nav-item{
+    width: 270px;
+
+}
+
+.btn-primary{
+    width: 670px;
+
+    
+}
+
+
+
+.modal-header{
+    background-color: black;
+    color: white;
+
+}
+
+.tabla {
+    width: 700px;
+    height: 200px;
+
+}
+
+
+
+.tabla td {
+    padding: 10px;
+    border: solid;
+    
+}
+
+.tabla th {
+    padding: 10px;
+    border: solid;
+    
+}
+
+.titulotabla1{
+    color: white;
+    background-color: black;
+
+
+}
+
+
+.titulotabla2{
+background-color: rgba(189, 189, 189, 0.881);
+
+}
+
+.titulotabla3{
+background-color: rgb(255, 255, 255);
+
+}
+.titulotabla4{
+background-color: rgb(205, 205, 205);
+
+}
+
+.Ubicacion iframe{
+    border: 2px solid black;
+}
+
+
+footer{
+    background-color: black;
+}
+
+.TEXTO h2{
+    color:white;
+    text-align: center;
+    padding: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.Pie{
+    display: flex;
+    justify-content: space-between;    
+    padding: 15px;
+}
+
+.Pie p{
+    color: white;
+    font-size: 20px;
+}
+
+.Pie i{
+    font-size: 30px;
+    padding: 5px;
+    color: white;
+    text-align: center;
+}

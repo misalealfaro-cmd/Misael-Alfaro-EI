@@ -1,0 +1,244 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+
+
+header{
+    display: flex;
+    justify-content: space-between;
+    height: 70px;    
+    background-color: rgb(236, 236, 236);
+    align-items: center;
+    padding: 10px;
+
+}
+
+body header {
+    z-index: 1;
+    height:80px;
+    position: fixed ;
+    top: 0;
+    width: 100%;
+    ;
+}
+
+
+.cuerpo{
+    padding-top: 82px;
+}
+
+.logo img{
+    height: 90px;
+    margin-right: 10px;
+    border-radius: 50px;
+}
+
+nav{
+    display: flex;
+}
+
+nav a{
+    color: black;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+
+    padding-right: 50px;
+}
+
+nav a:hover{
+    color: gray;
+    transition: 1s;
+}
+
+nav .Hijos{
+
+    display: none;
+    position: absolute;
+    width: 100%;
+}
+
+
+.slider{
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    position: relative
+
+}
+
+figure{
+    position: relative;
+    left: 0;
+    height: 600px;
+    width: 400%;
+    animation: 9s slide infinite;
+    display: flex;
+}
+
+.slide{
+    position:  relative;
+    width: 30%;
+    float: left;
+}
+
+.slide img{
+    width: 100%;
+    height: 325px;
+}   
+
+@keyframes slide{
+    0% {
+        left: 0;
+    }
+    10%{
+        left: 0;
+    }
+    20%{
+        left: -100%;
+    }
+    30%{
+        left: -100%;
+    }
+    40%{
+        left: -200%;
+    }
+    50%{
+        left: -200%;
+    }
+    55%{
+        left: -300%;
+    }
+    65%{
+        left: -300%;
+    }
+    66%{
+        left: -200%;
+    }
+    74%{
+        left: -200%;
+    }
+    75%{
+        left: -100%;
+    }
+    85%{
+        left: -100%;
+    }
+    90%{
+        left: 0;
+    }
+    1000%{
+        left: 0;
+    }
+
+}
+
+body{
+        background: linear-gradient(to right, rgb(234, 234, 234) 15%, rgba(196, 196, 196, 0.81)40%, rgb(117, 117, 117) 100%);
+
+}
+
+article { 
+    text-align: center;
+    padding: 20px;
+    font-size: +20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+
+
+.contenedores{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+
+.contenedores i{
+    font-size: 60px;
+}
+
+.contenedor1{
+    text-align: center;
+    padding: 60px;
+    border: solid 1px black;
+    border-radius: 20px;
+}
+
+.contenedor1:hover{
+    box-shadow: 2px 2px  rgb(0, 0, 0);
+    transition: 1s;
+}
+
+.contenedor1 i{
+    color: gray;
+}
+
+.contenedor2{
+    text-align: center;
+    padding: 60px;
+    border: solid 1px black;
+    border-radius: 20px;
+}
+.contenedor2:hover{
+    box-shadow: 2px 2px  rgb(0, 0, 0);
+    transition: 1s;
+}
+
+.contenedor2 i{
+    color: darkred;
+}
+
+
+.contenedor3{
+    text-align: center;
+    padding: 60px;
+    border: solid 1px black;
+    border-radius: 20px;
+}
+.contenedor3:hover{
+    box-shadow: 2px 2px  rgb(0, 0, 0);
+    transition: 1s;
+}
+
+
+.contenedor3 i{
+    color: green;
+}
+
+footer{
+    background-color: black;
+}
+
+.TEXTO h2{
+    color:white;
+    text-align: center;
+    padding: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.Pie{
+    display: flex;
+    justify-content: space-between;    
+    padding: 20px;
+}
+
+.Pie p{
+    color: white;
+    font-size: 20px;
+}
+
+.Pie i{
+    font-size: 30px;
+    padding: 5px;
+    color: white;
+    text-align: center;
+}

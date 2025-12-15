@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Misael Alfaro</title>
+    <link rel="stylesheet" href="Noticias.css">
+    <link rel="icon" href="Imagenes/gym logo2.jpg" type="jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        
+
+
+    <header>
+    <a href="#" class="logo">
+        <img src="Imagenes/gym logo2.jpg" alt="">
+    </a>
+    <nav>
+        <a href="Inicio.html">Inicio</a>
+        <a href="Nosotros.html">Nosotros</a>
+        <a href="Tienda.html">Tienda</a>
+        <a href="Contacto.html">Contacto</a>
+        <a class="dropdown-item" href="Blog.html">Blog</a>
+            
+    </nav>
+    </header>
+    
+    <div class="cuerpo">
+    <h1>Novedades y preguntas del sistema</h1>
+    <div class="articulos">
+    <article class="articulo1">
+        <h3>Alertas Categorizadas(Tabs)</h3>
+            <ul class="nav nav-tabs" id="myTab" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="home-tab" data-bs-toggle="tab" data-bs-target="#home-tab-pane" type="button" role="tab" aria-controls="home-tab-pane" aria-selected="true">Todas (3)</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="profile-tab" data-bs-toggle="tab" data-bs-target="#profile-tab-pane" type="button" role="tab" aria-controls="profile-tab-pane" aria-selected="false"><i class="fa-solid fa-check"></i>Exito (1)</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="tercero-tab" data-bs-toggle="tab" data-bs-target="#tercer-tab-pane" type="button" role="tab" aria-controls="profile-tab-pane" aria-selected="false"><i class="fa-solid fa-xmark"></i>Critico (1)</button>
+            </li>
+             <li class="nav-item" role="presentation">
+                <button class="nav-link" id="cuarto-tab" data-bs-toggle="tab" data-bs-target="#cuarto-tab-pane" type="button" role="tab" aria-controls="profile-tab-pane" aria-selected="false"><i class="fa-solid fa-bell"></i>Aviso (1)</button>
+            </li>
+            </ul>
+
+            <div class="tab-content" id="myTabContent">
+
+            <div class="tab-pane fade show active" id="home-tab-pane" role="tabpanel" aria-labelledby="home-tab" tabindex="0">
+             <h3>Registro completo</h3>
+                <div class="alert alert-success" role="alert">
+                  <strong>[Exito]</strong>  A simple success alert—check it out!
+            </div>
+                <div class="alert alert-danger" role="alert">
+                <strong>[Critico]</strong>    A simple danger alert—check it out!
+            </div>
+            <div class="alert alert-warning" role="alert">
+                <strong>[Aviso]</strong>    A simple warning alert—check it out!
+            </div>
+            </div>
+            
+            <div class="tab-pane fade" id="profile-tab-pane" role="tabpanel" aria-labelledby="profile-tab" tabindex="0">
+            <h3>Actualizaciones Exitosas</h3>
+                <div class="alert alert-success" role="alert">
+                <strong>Actualizacion:</strong> Se ha desplegado una nueva Actualizacion
+            </div>
+            </div>
+
+            <div class="tab-pane fade" id="tercer-tab-pane" role="tabpanel" aria-labelledby="tercero-tab" tabindex="0">
+            <h3>Eroores criticos</h3>
+            <div class="alert alert-danger" role="alert">
+                <strong>Problema critico:</strong> Retraso en la carga de imagenes. Estamos trabajando en una solucion
+            </div>
+            </div>
+
+            <div class="tab-pane fade" id="cuarto-tab-pane" role="tabpanel" aria-labelledby="cuarto-tab" tabindex="0">
+            <h3>Avisos y mantenimientos</h3>
+            <div class="alert alert-warning" role="alert">
+                <strong>Mantenimiento:</strong> La base de datos estara en mantenimiento
+            </div>
+            </div>
+
+
+
+            </div>
+
+    </article>
+
+    <article class="articulo2">
+        <h3>Preguntas frecuentes(Acordeon)</h3>
+        <br>
+        <div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        ¿Cuanto es el precio de la membresia mensual?
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Lorem ipsum dolor sit amet Lorem ipsum dolor sit Lorem, ipsum dolor.</amet></div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+       ¿Cuando llegan nuevos productos a la tienda?
+      </button>
+    </h2>
+    <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae, voluptatibus. Fugit nostrum eum necessitatibus.</div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+    ¿Cada cuanto agregan nuevo contenido?   
+    </button>
+    </h2>
+    <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat ex distinctio dolor quo enim.</div>
+    </div>
+  </div>
+</div>
+
+
+    </article>
+    </div>
+    </div>
+
+    <footer>
+        <div class="TEXTO">
+            <h2>Evaluacion integral isil 2025</h2>
+        </div>
+        <div class="Pie">
+            <div>
+            <p>Curso de Diseño y Desarrollo web</p>
+            </div>
+            <div>
+            <a href="https://www.instagram.com"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.youtube.com/"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://www.tiktok.com/"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]')
+    const popoverList = [...popoverTriggerList].map(popoverTriggerEl => new bootstrap.Popover(popoverTriggerEl))
+    </script>    
+
+
+
+</body>
+</html>
